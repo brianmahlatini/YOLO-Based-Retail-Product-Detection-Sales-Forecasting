@@ -187,7 +187,7 @@ python backend/scripts/train_model.py
 Run the API:
 
 ```bash
-uvicorn backend.app.main:app --reload
+uvicorn backend.app.main:app --host 127.0.0.1 --port 8765 --reload
 ```
 
 API endpoints:

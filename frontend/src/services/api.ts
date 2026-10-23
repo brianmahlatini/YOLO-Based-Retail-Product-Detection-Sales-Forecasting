@@ -1,6 +1,6 @@
 import type { DashboardResponse, DemandRecord, DetectionResult, ModelMetadata } from "../types/models";
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL ?? "/api";
+const API_BASE = import.meta.env.VITE_API_BASE_URL ?? "http://127.0.0.1:8765";
 
 async function parseResponse<T>(response: Response): Promise<T> {
   if (!response.ok) {

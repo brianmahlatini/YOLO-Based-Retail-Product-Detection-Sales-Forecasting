@@ -47,14 +47,15 @@ class DemandForecastingService:
         for record, predicted_units in zip(records, predictions):
             stock_on_hand = float(record.get("stock_on_hand", 0))
             shortage_units = max(float(predicted_units) - stock_on_hand, 0)
+            rounded_shortage = round(shortage_units, 2)
             results.append(
                 {
                     "store_id": str(record.get("store_id", "unknown")),
                     "product_id": str(record.get("product_id", "unknown")),
                     "predicted_units": round(float(predicted_units), 2),
                     "stock_on_hand": stock_on_hand,
-                    "shortage_units": round(shortage_units, 2),
-                    "shortage_risk": shortage_units > 0,
+                    "shortage_units": rounded_shortage,
+                    "shortage_risk": rounded_shortage > 0,
                 }
             )
         return results
