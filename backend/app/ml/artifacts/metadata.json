@@ -1,0 +1,24 @@
+{
+  "selected_model": "RandomForestRegressor",
+  "trained_models": [
+    "RandomForestRegressor",
+    "GradientBoostingRegressor"
+  ],
+  "metrics": {
+    "RandomForestRegressor": {
+      "mae": 1.9689179853693262,
+      "rmse": 3.140044069022292,
+      "wape": 0.05163669624244101
+    },
+    "GradientBoostingRegressor": {
+      "mae": 2.4337104252881723,
+      "rmse": 3.3308787766368857,
+      "wape": 0.06382630810754393
+    }
+  },
+  "dataset_rows": 8640,
+  "train_rows": 6912,
+  "test_rows": 1728,
+  "target": "units_sold",
+  "feature_summary": "Store, product, category, price, promotion, stock, visual shelf counts, checkout counts, competitor price index, temperature, holidays and calendar seasonality."
+}

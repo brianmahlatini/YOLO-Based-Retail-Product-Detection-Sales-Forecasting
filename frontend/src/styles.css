@@ -1,0 +1,277 @@
+:root {
+  color: #172026;
+  background: #f6f7f4;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  min-height: 100vh;
+  padding: 32px;
+}
+
+.app-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 24px;
+  align-items: end;
+  padding: 36px 0 24px;
+  border-bottom: 1px solid #d8ddd4;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 840px;
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 5vw, 4.8rem);
+  line-height: 0.98;
+  letter-spacing: 0;
+}
+
+h2 {
+  margin-bottom: 8px;
+  font-size: 1.35rem;
+}
+
+.app-header p {
+  max-width: 760px;
+  color: #4a565d;
+  font-size: 1.05rem;
+}
+
+.eyebrow {
+  margin-bottom: 8px;
+  color: #27605b;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.summary-panel,
+.metric-card {
+  border: 1px solid #d8ddd4;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 18px;
+}
+
+.summary-panel strong,
+.metric-card strong {
+  display: block;
+  margin: 4px 0;
+  color: #a23e2b;
+  font-size: 2.2rem;
+}
+
+.summary-panel span,
+.metric-card span,
+.summary-panel small,
+.metric-card small {
+  color: #59646a;
+}
+
+.band {
+  margin-top: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid #d8ddd4;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 18px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.feature-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.feature-strip span,
+.risk-pill {
+  border-radius: 999px;
+  padding: 6px 10px;
+  background: #e8efe9;
+  color: #24413c;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.controls-grid {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 24px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(120px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  color: #4b575c;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+input,
+select,
+button,
+.upload-control {
+  min-height: 42px;
+  border: 1px solid #bdc8c3;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #182326;
+  font: inherit;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px 10px;
+}
+
+button,
+.upload-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 14px;
+  background: #1f6a62;
+  color: #ffffff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.upload-control {
+  width: fit-content;
+  margin: 8px 0 18px;
+}
+
+.upload-control input {
+  display: none;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+th,
+td {
+  border-bottom: 1px solid #dde3df;
+  padding: 14px 12px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  color: #526066;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.risk-pill.high {
+  background: #fbe4da;
+  color: #9d351f;
+}
+
+.risk-pill.ok {
+  background: #dff0e7;
+  color: #1d6040;
+}
+
+.detection-layout {
+  display: grid;
+  grid-template-columns: 360px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.count-list {
+  display: grid;
+  gap: 8px;
+}
+
+.count-list div {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #d8ddd4;
+  padding: 8px 0;
+}
+
+.image-frame {
+  min-height: 300px;
+  border: 1px solid #d8ddd4;
+  border-radius: 8px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.image-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.empty-preview {
+  display: grid;
+  min-height: 300px;
+  place-items: center;
+  color: #6a767b;
+}
+
+.error-text {
+  color: #a23e2b;
+  font-weight: 800;
+}
+
+@media (max-width: 920px) {
+  main {
+    padding: 18px;
+  }
+
+  .app-header,
+  .controls-grid,
+  .detection-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid,
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

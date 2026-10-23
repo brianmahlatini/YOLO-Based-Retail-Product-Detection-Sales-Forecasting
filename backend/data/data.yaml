@@ -1,0 +1,9 @@
+path: C:/Users/l14/Desktop/Academics/Machine Learning BootCamp/YOLO-Based Retail Product Detection & Sales Forecasting/backend/data
+train: images
+val: images
+nc: 4
+names:
+  0: Milk 1L
+  1: Honey Cereal
+  2: Cola Soda
+  3: Salted Chips

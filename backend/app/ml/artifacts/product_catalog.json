@@ -1,0 +1,46 @@
+[
+  {
+    "product_id": "milk_1l",
+    "label": "Milk 1L",
+    "category": "dairy",
+    "price": 2.49,
+    "rgb": [
+      42,
+      128,
+      220
+    ]
+  },
+  {
+    "product_id": "cereal_honey",
+    "label": "Honey Cereal",
+    "category": "grocery",
+    "price": 4.99,
+    "rgb": [
+      238,
+      181,
+      55
+    ]
+  },
+  {
+    "product_id": "soda_cola",
+    "label": "Cola Soda",
+    "category": "beverages",
+    "price": 1.79,
+    "rgb": [
+      196,
+      45,
+      48
+    ]
+  },
+  {
+    "product_id": "chips_salted",
+    "label": "Salted Chips",
+    "category": "snacks",
+    "price": 2.99,
+    "rgb": [
+      72,
+      166,
+      93
+    ]
+  }
+]
