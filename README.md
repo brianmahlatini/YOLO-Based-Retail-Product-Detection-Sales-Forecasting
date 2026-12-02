@@ -1,5 +1,7 @@
 # YOLO-Based Retail Product Detection Sales Forecasting
 
+> **📌 Portfolio version:** this project is a portfolio version of the kind of system I build for companies. Client data is confidential and can't be shared publicly, so it is built on non-confidential data that mirrors a real business scenario — the data used is described in this README.
+
 A senior-level full-stack machine learning project for retail inventory planning. The system detects visible products in shelf images, converts those visual counts into planning signals, and uses a separate supervised demand forecasting model to predict product-store sales and potential stock shortages.
 
 YOLO detects visible products. The sales forecast is produced by a separate supervised ML model trained on historical transaction, inventory, promotion, seasonality, and visual-count features.
